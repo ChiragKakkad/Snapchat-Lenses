@@ -1,0 +1,75 @@
+{
+    "InspectorUiComponent": {
+        "collapsedList": [
+            [
+                "1709400968404554:47080"
+            ]
+        ]
+    },
+    "MapUiComponent": {},
+    "Material::UiComponent": {
+        "active_graph_asset": "-1:-1"
+    },
+    "MetaInfoUIComponent": {},
+    "ObjectTracking3DUIComponent": {
+        "foldedOwnerSceneObjects": []
+    },
+    "PreviewUiComponent": {},
+    "ResourceUiComponent": {
+        "collapsedList": [
+            [
+                [
+                    "1"
+                ],
+                [
+                    "2"
+                ],
+                [
+                    "Caveat"
+                ],
+                [
+                    "Indie Flower"
+                ]
+            ]
+        ]
+    },
+    "SceneTreeUiComponent": {
+        "collapsedList": [
+            []
+        ],
+        "selectionSetList": {}
+    },
+    "Script::UiComponent": {
+        "active_graph_asset": "-1:-1"
+    },
+    "VFX::UiComponent": {
+        "active_graph_asset": "-1:-1"
+    },
+    "IFileManager": {},
+    "IResourceManager": {},
+    "InspectorComponent": {},
+    "LayerComponent": {},
+    "RemoteApi::ModelManager": {},
+    "RenderOrderComponent": {},
+    "WorldComponent": {},
+    "AssetImportController": {},
+    "Compression::IController": {},
+    "DigitalGoodsController": {},
+    "IResourceController": {
+        "sourcePaths": {
+            "1709400656153266:11856": "C:/Users/Chiku/Downloads/1.png",
+            "1709656213131252:8490": "C:/Users/Chiku/Downloads/2.png",
+            "1709660502688835:18430": "C:/Program Files/Snap Inc/Lens Studio//Studio3DResources.bundle//Presets/Fonts/Caveat-Regular.ttf",
+            "1709743451031233:59873": "C:/Program Files/Snap Inc/Lens Studio//Studio3DResources.bundle//Presets/Fonts/IndieFlower.ttf"
+        }
+    },
+    "InspectorController": {
+        "selection": {
+            "objects": [
+                "1709743323275885:33183"
+            ]
+        }
+    },
+    "ObjectPrefabController": {},
+    "ObjectTracking3DController": {}
+}

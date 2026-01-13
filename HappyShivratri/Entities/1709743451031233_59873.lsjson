@@ -1,0 +1,33 @@
+{
+    "1709743450979766:59870": {
+        "IFileManager": {
+            "path": "Files/File_1709743450979766_59870.ttf"
+        }
+    },
+    "1709743451031233:59873": {
+        "IResourceController": {
+            "name": "Indie Flower",
+            "type": 13,
+            "subtype": 0,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1709743451034320:59874",
+            "fileId": "1709743450979766:59870",
+            "publicId": "1709743451059184:59879",
+            "expected_hash": "cbd50882df82be5fce046e52b302e316"
+        },
+        "IResourceManager": {
+            "uid": "1709743451034320:59874",
+            "name": "Files/File_1709743450979766_59870.ttf",
+            "flags": 1
+        }
+    },
+    "1709743451059184:59879": {
+        "IResourceController": {
+            "public": {
+                "path": "Indie Flower.ttf",
+                "hash": "cbd50882df82be5fce046e52b302e316"
+            }
+        }
+    }
+}

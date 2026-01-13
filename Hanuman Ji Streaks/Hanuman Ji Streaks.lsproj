@@ -1,0 +1,1539 @@
+{
+    "lens_id": "",
+    "document_id": "OdgsZQWvhYcMCcDQ7sBU",
+    "original_document_id": "OdgsZQWvhYcMCcDQ7sBU",
+    "version": "29",
+    "lastChanged": "1738490133684",
+    "preview": "icon.png",
+    "videoPreview": "preview.mp4",
+    "videoPreviewUpdateTime": "",
+    "isReadOnly": "false",
+    "isAutoSaved": "false",
+    "api_level": "public",
+    "public_api_user_data_access": "unrestricted",
+    "studioVersion": {
+        "createdWith": {
+            "type": "Public",
+            "major": "4",
+            "minor": "25",
+            "patch": "1",
+            "build": "0"
+        },
+        "lastSavedWith": {
+            "type": "Public",
+            "major": "4",
+            "minor": "25",
+            "patch": "1",
+            "build": "0"
+        }
+    },
+    "view": {
+        "ResourceUiComponent": {
+            "collapsedList": [
+                [
+                    [
+                        "Anjeneya"
+                    ],
+                    [
+                        "Baby hanuman"
+                    ],
+                    [
+                        "Echopark"
+                    ],
+                    [
+                        "Echopark",
+                        "Diff"
+                    ],
+                    [
+                        "Echopark",
+                        "Specular"
+                    ],
+                    [
+                        "Hanuman  (1)"
+                    ],
+                    [
+                        "Hanuman (1)"
+                    ],
+                    [
+                        "Hanuman (2)"
+                    ],
+                    [
+                        "Hanuman (3)"
+                    ],
+                    [
+                        "Hanuman (4)"
+                    ],
+                    [
+                        "Hanuman (5)"
+                    ],
+                    [
+                        "Hanuman (6)"
+                    ],
+                    [
+                        "Hanuman (7)"
+                    ],
+                    [
+                        "Hanuman (8)"
+                    ],
+                    [
+                        "TapToChange"
+                    ]
+                ]
+            ]
+        },
+        "SceneTreeUiComponent": {
+            "collapsedList": [
+                ""
+            ],
+            "selectionSetList": ""
+        },
+        "MetaInfoUIComponent": {
+            "icon_hash": "ba92ce86a7847638d96ec65c3336e1c8",
+            "icon_path": "icon.png",
+            "hints": [
+                ""
+            ],
+            "lens": "HanuManJi Streaks",
+            "applicability": "3",
+            "lens_descriptors": "",
+            "Spectacles2021UseAllowed": "false"
+        },
+        "PreviewUiComponent": {
+            "preview_descriptor": {
+                "is_capture": "0",
+                "camera_type": "2"
+            },
+            "show_snap_ui": "true",
+            "show_sponsored_ui": "false",
+            "preview_images_project_config": {
+                "back_preview_id": "bundle:Preview\/Images\/Beach.jpg",
+                "back_preview_is_favorite": "false",
+                "front_preview_id": "bundle:Preview\/Images\/Person 1.jpg",
+                "front_preview_is_favorite": "false"
+            },
+            "preview_videos_project_config": {
+                "back_preview_id": "bundle:Preview\/Videos\/Beach.webm",
+                "back_preview_is_favorite": "false",
+                "front_preview_id": "bundle:Preview\/Videos\/Idle Person 1.webm",
+                "front_preview_is_favorite": "false"
+            },
+            "preview_ie_project_config": {
+                "back_preview_id": "bundle:Preview\/InteractiveEnvironments\/Colorful Home",
+                "back_preview_is_favorite": "false",
+                "front_preview_id": "bundle:Preview\/InteractiveEnvironments\/Colorful Home",
+                "front_preview_is_favorite": "false"
+            }
+        },
+        "InspectorUiComponent": {
+            "collapsedList": [
+                ""
+            ]
+        },
+        "ObjectTracking3DUIComponent": {
+            "foldedOwnerSceneObjects": ""
+        },
+        "MapUiComponent": {
+            "mapPinPoints": ""
+        },
+        "Material::UiComponent": {
+            "active_graph_asset": "-1:-1"
+        },
+        "Script::UiComponent": {
+            "active_graph_asset": "1738489316565784:140125"
+        },
+        "VFX::UiComponent": {
+            "active_graph_asset": "-1:-1"
+        }
+    },
+    "model": {
+        "IResourceManager": {
+            "list": [
+                {
+                    "resId": "1",
+                    "uid": "1:1",
+                    "name": "Camera Output",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "0"
+                },
+                {
+                    "resId": "2",
+                    "uid": "2:2",
+                    "name": "Camera Input",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "0"
+                },
+                {
+                    "resId": "10",
+                    "uid": "1588296316843646:534374",
+                    "name": "Files\/File3.jpeg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "11",
+                    "uid": "1588296316857901:534385",
+                    "name": "Files\/File5.jpeg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "12",
+                    "uid": "8675309:9035768",
+                    "name": "Physics Root World Settings Asset",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "0"
+                },
+                {
+                    "resId": "13",
+                    "uid": "1738489316565784:140125",
+                    "name": "Files\/File8",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "14",
+                    "uid": "1738489504077293:179551",
+                    "name": "Files\/File10.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "15",
+                    "uid": "1738489505050227:179600",
+                    "name": "Files\/File13.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "16",
+                    "uid": "1738489505758106:179922",
+                    "name": "Files\/File16.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "17",
+                    "uid": "1738489506426525:180232",
+                    "name": "Files\/File19.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "18",
+                    "uid": "1738489507180603:180556",
+                    "name": "Files\/File22.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "19",
+                    "uid": "1738489507749977:180892",
+                    "name": "Files\/File25.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "20",
+                    "uid": "1738489508213194:181228",
+                    "name": "Files\/File28.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "21",
+                    "uid": "1738489508693135:181565",
+                    "name": "Files\/File31.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "22",
+                    "uid": "1738489509181187:181908",
+                    "name": "Files\/File34.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "23",
+                    "uid": "1738489510071954:182276",
+                    "name": "Files\/File37.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                },
+                {
+                    "resId": "24",
+                    "uid": "1738489510633058:182629",
+                    "name": "Files\/File40.jpg",
+                    "sourceFilePath": "",
+                    "additionalProperties": "",
+                    "flags": "1"
+                }
+            ],
+            "MaterialUpdateManager": {
+                "unrecognizedMaterials": ""
+            }
+        },
+        "InspectorComponent": {
+            "Component": {
+                "EyeColorVisual": {
+                    "uidData": "",
+                    "generalData": ""
+                },
+                "FaceStretchVisual": {
+                    "uidsToFeatureNamesWithIntensity": ""
+                },
+                "ScreenTransform": {
+                    "uidData": [
+                        {
+                            "k": "1738489394366931:145570",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489401174407:147708",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489401855820:149367",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489402871783:151736",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489403862859:154149",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489404837109:156444",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489405774901:158765",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489406879177:161107",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489407886321:163476",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489408715497:165602",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        },
+                        {
+                            "k": "1738489409741982:168224",
+                            "v": {
+                                "isBasicMode": "true",
+                                "basicModeSetup": {
+                                    "fixWidth": "false",
+                                    "fixHeight": "false",
+                                    "attachBottom": "false",
+                                    "attachLeft": "false",
+                                    "attachRight": "false",
+                                    "attachTop": "false"
+                                }
+                            }
+                        }
+                    ],
+                    "generalData": ""
+                }
+            }
+        },
+        "RenderOrderComponent": {
+            "autoRenderOrder": {
+                "0": "1517446348227994:84813",
+                "1": "1517446348228144:84822",
+                "2": "1528843813151434:5126",
+                "3": "1738489341858959:141610",
+                "4": "1738489393952135:145368",
+                "5": "1738489394038473:145431",
+                "6": "1738489394366131:145569",
+                "7": "1738489401112320:147469",
+                "8": "1738489401772342:149126",
+                "9": "1738489402797548:151495",
+                "10": "1738489403794749:153908",
+                "11": "1738489404767110:156204",
+                "12": "1738489405675452:158522",
+                "13": "1738489406810226:160868",
+                "14": "1738489407827824:163239",
+                "15": "1738489408601906:165359",
+                "16": "1738489409639633:167981"
+            }
+        },
+        "LayerComponent": {
+            "nextLayerId": "2",
+            "showOrthographicLayer": "true",
+            "layersInfo": [
+                {
+                    "layerId": "0",
+                    "layerName": "Default Layer",
+                    "layerMask": "1",
+                    "colorCode": "20"
+                },
+                {
+                    "layerId": "1",
+                    "layerName": "Orthographic Layer",
+                    "layerMask": "1048576",
+                    "colorCode": "21"
+                }
+            ]
+        },
+        "IFileManager": {
+            "pathes": [
+                {
+                    "k": "3",
+                    "v": "Files\/File3.jpeg"
+                },
+                {
+                    "k": "4",
+                    "v": "Files\/File4.jpeg"
+                },
+                {
+                    "k": "5",
+                    "v": "Files\/File5.jpeg"
+                },
+                {
+                    "k": "6",
+                    "v": "Files\/File6.jpeg"
+                },
+                {
+                    "k": "7",
+                    "v": "Files\/File7.hdr"
+                },
+                {
+                    "k": "8",
+                    "v": "Files\/File8"
+                },
+                {
+                    "k": "9",
+                    "v": "Files\/File9.lsscript"
+                },
+                {
+                    "k": "10",
+                    "v": "Files\/File10.jpg"
+                },
+                {
+                    "k": "11",
+                    "v": "Files\/File11.jpg"
+                },
+                {
+                    "k": "12",
+                    "v": "Files\/File12.jpg"
+                },
+                {
+                    "k": "13",
+                    "v": "Files\/File13.jpg"
+                },
+                {
+                    "k": "14",
+                    "v": "Files\/File14.jpg"
+                },
+                {
+                    "k": "15",
+                    "v": "Files\/File15.jpg"
+                },
+                {
+                    "k": "16",
+                    "v": "Files\/File16.jpg"
+                },
+                {
+                    "k": "17",
+                    "v": "Files\/File17.jpg"
+                },
+                {
+                    "k": "18",
+                    "v": "Files\/File18.jpg"
+                },
+                {
+                    "k": "19",
+                    "v": "Files\/File19.jpg"
+                },
+                {
+                    "k": "20",
+                    "v": "Files\/File20.jpg"
+                },
+                {
+                    "k": "21",
+                    "v": "Files\/File21.jpg"
+                },
+                {
+                    "k": "22",
+                    "v": "Files\/File22.jpg"
+                },
+                {
+                    "k": "23",
+                    "v": "Files\/File23.jpg"
+                },
+                {
+                    "k": "24",
+                    "v": "Files\/File24.jpg"
+                },
+                {
+                    "k": "25",
+                    "v": "Files\/File25.jpg"
+                },
+                {
+                    "k": "26",
+                    "v": "Files\/File26.jpg"
+                },
+                {
+                    "k": "27",
+                    "v": "Files\/File27.jpg"
+                },
+                {
+                    "k": "28",
+                    "v": "Files\/File28.jpg"
+                },
+                {
+                    "k": "29",
+                    "v": "Files\/File29.jpg"
+                },
+                {
+                    "k": "30",
+                    "v": "Files\/File30.jpg"
+                },
+                {
+                    "k": "31",
+                    "v": "Files\/File31.jpg"
+                },
+                {
+                    "k": "32",
+                    "v": "Files\/File32.jpg"
+                },
+                {
+                    "k": "33",
+                    "v": "Files\/File33.jpg"
+                },
+                {
+                    "k": "34",
+                    "v": "Files\/File34.jpg"
+                },
+                {
+                    "k": "35",
+                    "v": "Files\/File35.jpg"
+                },
+                {
+                    "k": "36",
+                    "v": "Files\/File36.jpg"
+                },
+                {
+                    "k": "37",
+                    "v": "Files\/File37.jpg"
+                },
+                {
+                    "k": "38",
+                    "v": "Files\/File38.jpg"
+                },
+                {
+                    "k": "39",
+                    "v": "Files\/File39.jpg"
+                },
+                {
+                    "k": "40",
+                    "v": "Files\/File40.jpg"
+                },
+                {
+                    "k": "41",
+                    "v": "Files\/File41.jpg"
+                },
+                {
+                    "k": "42",
+                    "v": "Files\/File42.jpg"
+                }
+            ]
+        },
+        "RemoteApi::ModelManager": {
+            "api_specs": ""
+        },
+        "WorldComponent": {
+            "sceneFile": "scene.scn",
+            "sceneType": "binaryScene",
+            "hitTestDisabledObjectsList": {
+                "type_name": "array"
+            }
+        }
+    },
+    "controller": {
+        "IResourceController": {
+            "public": {
+                "pathes": [
+                    {
+                        "k": "967",
+                        "v": "Echopark.hdr"
+                    },
+                    {
+                        "k": "976",
+                        "v": "TapToChange.lsscript"
+                    },
+                    {
+                        "k": "977",
+                        "v": "Hanuman (4).jpg"
+                    },
+                    {
+                        "k": "978",
+                        "v": "Hanuman (5).jpg"
+                    },
+                    {
+                        "k": "979",
+                        "v": "Hanuman (6).jpg"
+                    },
+                    {
+                        "k": "980",
+                        "v": "Hanuman (7).jpg"
+                    },
+                    {
+                        "k": "981",
+                        "v": "Hanuman (8).jpg"
+                    },
+                    {
+                        "k": "982",
+                        "v": "Anjeneya.jpg"
+                    },
+                    {
+                        "k": "983",
+                        "v": "Baby hanuman.jpg"
+                    },
+                    {
+                        "k": "984",
+                        "v": "Hanuman  (1).jpg"
+                    },
+                    {
+                        "k": "985",
+                        "v": "Hanuman (1).jpg"
+                    },
+                    {
+                        "k": "986",
+                        "v": "Hanuman (2).jpg"
+                    },
+                    {
+                        "k": "987",
+                        "v": "Hanuman (3).jpg"
+                    }
+                ],
+                "hashes": [
+                    {
+                        "k": "1",
+                        "v": "671afbc1d6810060ccbaac866a91cfa1"
+                    },
+                    {
+                        "k": "2",
+                        "v": "8e599835d0d45c5879eafb1f474469cd"
+                    },
+                    {
+                        "k": "967",
+                        "v": "0cf0e87a54f33218fcf92a12d7f0ede2"
+                    },
+                    {
+                        "k": "976",
+                        "v": "494eedf4f72b5b66abb42e77205506db"
+                    },
+                    {
+                        "k": "977",
+                        "v": "592cf4594996ecbdc7d63c4491637d12"
+                    },
+                    {
+                        "k": "978",
+                        "v": "6addd0697fa49772e44267c4d4087786"
+                    },
+                    {
+                        "k": "979",
+                        "v": "3cdb39bd3a8c9e451d370446b6682e68"
+                    },
+                    {
+                        "k": "980",
+                        "v": "ce98b710f061bf620581d190c08e7300"
+                    },
+                    {
+                        "k": "981",
+                        "v": "540b3f209ca5a6c49b189ae9793f4e6e"
+                    },
+                    {
+                        "k": "982",
+                        "v": "7ad19bc3d7f7c591a975e32e7d36e7c4"
+                    },
+                    {
+                        "k": "983",
+                        "v": "8f5a4395cf1bb2558f80b4acfba65c07"
+                    },
+                    {
+                        "k": "984",
+                        "v": "493ca85d5da0602858573ff517e7d532"
+                    },
+                    {
+                        "k": "985",
+                        "v": "60d88775fad8c71322c4e0413441e768"
+                    },
+                    {
+                        "k": "986",
+                        "v": "924dc54328c2e7e7f0c8553999e08bdd"
+                    },
+                    {
+                        "k": "987",
+                        "v": "2193c32333d64ce2209b08fb3bf6f1ba"
+                    }
+                ],
+                "publicState": {
+                    "tree": {
+                        "isFolder": "true",
+                        "lastModified": "2025-02-02T15:15:10",
+                        "name": "Public",
+                        "hash": "bed6befc33ebecebefc7b9b637e822fc",
+                        "children": [
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-13T11:41:10",
+                                "name": "Anjeneya.jpg",
+                                "hash": "7ad19bc3d7f7c591a975e32e7d36e7c4",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-13T11:40:06",
+                                "name": "Baby hanuman.jpg",
+                                "hash": "8f5a4395cf1bb2558f80b4acfba65c07",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-07-21T16:54:42",
+                                "name": "Echopark.hdr",
+                                "hash": "0cf0e87a54f33218fcf92a12d7f0ede2",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-07-21T16:54:42",
+                                "name": "folder.lock",
+                                "hash": "d41d8cd98f00b204e9800998ecf8427e",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-13T11:40:14",
+                                "name": "Hanuman  (1).jpg",
+                                "hash": "493ca85d5da0602858573ff517e7d532",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:07:10",
+                                "name": "Hanuman (1).jpg",
+                                "hash": "60d88775fad8c71322c4e0413441e768",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:07:16",
+                                "name": "Hanuman (2).jpg",
+                                "hash": "924dc54328c2e7e7f0c8553999e08bdd",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:07:19",
+                                "name": "Hanuman (3).jpg",
+                                "hash": "2193c32333d64ce2209b08fb3bf6f1ba",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:07:29",
+                                "name": "Hanuman (4).jpg",
+                                "hash": "592cf4594996ecbdc7d63c4491637d12",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:07:48",
+                                "name": "Hanuman (5).jpg",
+                                "hash": "6addd0697fa49772e44267c4d4087786",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:08:17",
+                                "name": "Hanuman (6).jpg",
+                                "hash": "3cdb39bd3a8c9e451d370446b6682e68",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:09:30",
+                                "name": "Hanuman (7).jpg",
+                                "hash": "ce98b710f061bf620581d190c08e7300",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-06-09T02:09:46",
+                                "name": "Hanuman (8).jpg",
+                                "hash": "540b3f209ca5a6c49b189ae9793f4e6e",
+                                "children": ""
+                            },
+                            {
+                                "isFolder": "false",
+                                "lastModified": "2022-07-21T16:54:00",
+                                "name": "TapToChange.lsscript",
+                                "hash": "494eedf4f72b5b66abb42e77205506db",
+                                "children": ""
+                            }
+                        ]
+                    }
+                },
+                "complexResources": ""
+            },
+            "tree": {
+                "name": "",
+                "type": "0",
+                "subtype": "-1",
+                "resourceId": "-1",
+                "dependency": "0",
+                "hidden": "false",
+                "uid": "-1:-1",
+                "fileId": "18446744073709551615",
+                "originalId": "18446744073709551615",
+                "publicId": "18446744073709551615",
+                "source": "",
+                "additional": "",
+                "resources": [
+                    {
+                        "name": "Render Target",
+                        "type": "1",
+                        "subtype": "1",
+                        "resourceId": "1",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1:1",
+                        "fileId": "18446744073709551615",
+                        "originalId": "18446744073709551615",
+                        "publicId": "18446744073709551615",
+                        "source": "",
+                        "additional": ""
+                    },
+                    {
+                        "name": "Device Camera Texture",
+                        "type": "1",
+                        "subtype": "3",
+                        "resourceId": "2",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "2:2",
+                        "fileId": "18446744073709551615",
+                        "originalId": "18446744073709551615",
+                        "publicId": "18446744073709551615",
+                        "source": "",
+                        "additional": ""
+                    },
+                    {
+                        "name": "Physics Root World Settings",
+                        "type": "36",
+                        "subtype": "1",
+                        "resourceId": "12",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "8675309:9035768",
+                        "fileId": "18446744073709551615",
+                        "originalId": "18446744073709551615",
+                        "publicId": "18446744073709551615",
+                        "source": "",
+                        "additional": ""
+                    },
+                    {
+                        "name": "Echopark",
+                        "type": "9",
+                        "subtype": "-1",
+                        "resourceId": "-1",
+                        "dependency": "2",
+                        "hidden": "false",
+                        "uid": "-1:-1",
+                        "fileId": "7",
+                        "originalId": "18446744073709551615",
+                        "publicId": "967",
+                        "source": "",
+                        "additional": "",
+                        "resources": [
+                            {
+                                "name": "Diff",
+                                "type": "1",
+                                "subtype": "9",
+                                "resourceId": "10",
+                                "dependency": "1",
+                                "hidden": "false",
+                                "uid": "1588296316843646:534374",
+                                "fileId": "3",
+                                "originalId": "4",
+                                "publicId": "18446744073709551615",
+                                "source": "",
+                                "additional": ""
+                            },
+                            {
+                                "name": "Specular",
+                                "type": "1",
+                                "subtype": "9",
+                                "resourceId": "11",
+                                "dependency": "1",
+                                "hidden": "false",
+                                "uid": "1588296316857901:534385",
+                                "fileId": "5",
+                                "originalId": "6",
+                                "publicId": "18446744073709551615",
+                                "source": "",
+                                "additional": ""
+                            }
+                        ]
+                    },
+                    {
+                        "name": "TapToChange",
+                        "type": "4",
+                        "subtype": "1",
+                        "resourceId": "13",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489316565784:140125",
+                        "fileId": "8",
+                        "originalId": "9",
+                        "publicId": "976",
+                        "source": "C:\/Users\/Chiku\/AppData\/Local\/Snap\/Lens Studio\/cache\/temp\/StudionGIzdXTltbaT\/\/system\/\/emergencyFiles\/emergencyGraph.lsscript",
+                        "additional": ""
+                    },
+                    {
+                        "name": "Hanuman (4)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "14",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489504077293:179551",
+                        "fileId": "10",
+                        "originalId": "11",
+                        "publicId": "977",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (4).jpg",
+                        "additional": {
+                            "originHash": "592cf4594996ecbdc7d63c4491637d12"
+                        }
+                    },
+                    {
+                        "name": "Hanuman (5)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "15",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489505050227:179600",
+                        "fileId": "13",
+                        "originalId": "14",
+                        "publicId": "978",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (5).jpg",
+                        "additional": {
+                            "originHash": "6addd0697fa49772e44267c4d4087786"
+                        }
+                    },
+                    {
+                        "name": "Hanuman (6)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "16",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489505758106:179922",
+                        "fileId": "16",
+                        "originalId": "17",
+                        "publicId": "979",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (6).jpg",
+                        "additional": {
+                            "originHash": "3cdb39bd3a8c9e451d370446b6682e68"
+                        }
+                    },
+                    {
+                        "name": "Hanuman (8)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "18",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489507180603:180556",
+                        "fileId": "22",
+                        "originalId": "23",
+                        "publicId": "981",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (8).jpg",
+                        "additional": {
+                            "originHash": "540b3f209ca5a6c49b189ae9793f4e6e"
+                        }
+                    },
+                    {
+                        "name": "Anjeneya",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "19",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489507749977:180892",
+                        "fileId": "25",
+                        "originalId": "26",
+                        "publicId": "982",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Anjeneya.jpg",
+                        "additional": {
+                            "originHash": "7ad19bc3d7f7c591a975e32e7d36e7c4"
+                        }
+                    },
+                    {
+                        "name": "Baby hanuman",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "20",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489508213194:181228",
+                        "fileId": "28",
+                        "originalId": "29",
+                        "publicId": "983",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Baby hanuman.jpg",
+                        "additional": {
+                            "originHash": "8f5a4395cf1bb2558f80b4acfba65c07"
+                        }
+                    },
+                    {
+                        "name": "Hanuman  (1)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "21",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489508693135:181565",
+                        "fileId": "31",
+                        "originalId": "32",
+                        "publicId": "984",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman  (1).jpg",
+                        "additional": {
+                            "originHash": "493ca85d5da0602858573ff517e7d532"
+                        }
+                    },
+                    {
+                        "name": "Hanuman (2)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "23",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489510071954:182276",
+                        "fileId": "37",
+                        "originalId": "38",
+                        "publicId": "986",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (2).jpg",
+                        "additional": {
+                            "originHash": "924dc54328c2e7e7f0c8553999e08bdd"
+                        }
+                    },
+                    {
+                        "name": "Hanuman (3)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "24",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489510633058:182629",
+                        "fileId": "40",
+                        "originalId": "41",
+                        "publicId": "987",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (3).jpg",
+                        "additional": {
+                            "originHash": "2193c32333d64ce2209b08fb3bf6f1ba"
+                        }
+                    },
+                    {
+                        "name": "Hanuman (1)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "22",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489509181187:181908",
+                        "fileId": "34",
+                        "originalId": "35",
+                        "publicId": "985",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (1).jpg",
+                        "additional": {
+                            "originHash": "60d88775fad8c71322c4e0413441e768"
+                        }
+                    },
+                    {
+                        "name": "Hanuman (7)",
+                        "type": "1",
+                        "subtype": "9",
+                        "resourceId": "17",
+                        "dependency": "0",
+                        "hidden": "false",
+                        "uid": "1738489506426525:180232",
+                        "fileId": "19",
+                        "originalId": "20",
+                        "publicId": "980",
+                        "source": "H:\/NORD 2024 3rd October + 13th Nov\/HanuMan\/Hanuman (7).jpg",
+                        "additional": {
+                            "originHash": "ce98b710f061bf620581d190c08e7300"
+                        }
+                    }
+                ]
+            }
+        },
+        "InspectorController": {
+            "selection": {
+                "objects": [
+                    "1738489409639633:167981"
+                ]
+            }
+        },
+        "EffectsController": {
+            "1": "",
+            "2": "",
+            "3": "",
+            "4": "",
+            "5": "",
+            "6": "",
+            "7": "",
+            "8": "",
+            "10": "",
+            "11": "",
+            "12": "",
+            "13": "",
+            "14": "",
+            "15": "",
+            "16": "",
+            "17": "",
+            "18": "",
+            "19": "",
+            "20": "",
+            "22": "",
+            "23": "",
+            "24": "",
+            "25": "",
+            "26": "",
+            "27": "",
+            "28": "",
+            "29": "",
+            "30": "",
+            "31": "",
+            "32": ""
+        },
+        "ObjectPrefabController": {
+            "state": {
+                "objectToInfo": ""
+            },
+            "importInfo": ""
+        },
+        "Compression::IController": {
+            "new_compression_info": [
+                {
+                    "k": "1738489504077293:179551",
+                    "v": {
+                        "infos": {
+                            "originalSize": "281136",
+                            "compressedSize": "281136",
+                            "originalRAM": "7544832",
+                            "compressedRAM": "7544832",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "12",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489505050227:179600",
+                    "v": {
+                        "infos": {
+                            "originalSize": "119429",
+                            "compressedSize": "119429",
+                            "originalRAM": "7544832",
+                            "compressedRAM": "7544832",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "15",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489505758106:179922",
+                    "v": {
+                        "infos": {
+                            "originalSize": "156875",
+                            "compressedSize": "156875",
+                            "originalRAM": "7544832",
+                            "compressedRAM": "7544832",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "18",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489506426525:180232",
+                    "v": {
+                        "infos": {
+                            "originalSize": "105459",
+                            "compressedSize": "105459",
+                            "originalRAM": "7544832",
+                            "compressedRAM": "7544832",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "21",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489507180603:180556",
+                    "v": {
+                        "infos": {
+                            "originalSize": "91140",
+                            "compressedSize": "91140",
+                            "originalRAM": "7544832",
+                            "compressedRAM": "7544832",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "24",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489507749977:180892",
+                    "v": {
+                        "infos": {
+                            "originalSize": "51345",
+                            "compressedSize": "51345",
+                            "originalRAM": "3042000",
+                            "compressedRAM": "3042000",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "27",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489508213194:181228",
+                    "v": {
+                        "infos": {
+                            "originalSize": "51982",
+                            "compressedSize": "51982",
+                            "originalRAM": "3283200",
+                            "compressedRAM": "3283200",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "30",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489508693135:181565",
+                    "v": {
+                        "infos": {
+                            "originalSize": "118111",
+                            "compressedSize": "118111",
+                            "originalRAM": "3081648",
+                            "compressedRAM": "3081648",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "33",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489509181187:181908",
+                    "v": {
+                        "infos": {
+                            "originalSize": "81990",
+                            "compressedSize": "81990",
+                            "originalRAM": "4466700",
+                            "compressedRAM": "4466700",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "36",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489510071954:182276",
+                    "v": {
+                        "infos": {
+                            "originalSize": "110769",
+                            "compressedSize": "110769",
+                            "originalRAM": "7544832",
+                            "compressedRAM": "7544832",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "39",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                },
+                {
+                    "k": "1738489510633058:182629",
+                    "v": {
+                        "infos": {
+                            "originalSize": "66659",
+                            "compressedSize": "66659",
+                            "originalRAM": "3209340",
+                            "compressedRAM": "3209340",
+                            "extension": "jpg",
+                            "settings": {
+                                "isCompressed": "false",
+                                "level": "0",
+                                "type": "0",
+                                "subtype": "9"
+                            }
+                        },
+                        "uncompressed_file": "42",
+                        "compressed_files": "",
+                        "desiredSettings": {
+                            "isCompressed": "true",
+                            "level": "3",
+                            "type": "0",
+                            "subtype": "9"
+                        }
+                    }
+                }
+            ]
+        },
+        "AssetLibController": {
+            "itemUidToID": ""
+        }
+    },
+    "templateName": "Empty Project",
+    "templateUrl": "Lens Studio version 4.25.1"
+}
