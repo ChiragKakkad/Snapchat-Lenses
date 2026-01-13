@@ -1,0 +1,79 @@
+{
+    "1708245191582852:8789": {
+        "IFileManager": {
+            "path": "Files/File_1708245191582852_8789.pvr"
+        }
+    },
+    "1708245192271365:8950": {
+        "IResourceController": {
+            "name": "Orange Sun Sky Clouds Morning Snapchat Geofilter",
+            "type": 1,
+            "subtype": 9,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1708245192783503:9063",
+            "fileId": "1708245191582852:8789",
+            "originalId": "1708245192791573:9068",
+            "publicId": "1708245193467165:9198",
+            "expected_hash": "e12e436aa1556a0dfcc772591ca46dde",
+            "additional": {
+                "originHash": "f35874735c48aa478512cf6b576aa1b9"
+            }
+        },
+        "IResourceManager": {
+            "uid": "1708245192783503:9063",
+            "name": "Files/File_1708245191582852_8789.png",
+            "flags": 1
+        }
+    },
+    "1708245192783503:9063": {
+        "Compression::IController": {
+            "compressed_files": [
+                {
+                    "k": {
+                        "settings_hash": "2049",
+                        "uncompressed_hash": "f35874735c48aa478512cf6b576aa1b9"
+                    },
+                    "v": "1708245241640278:20037"
+                }
+            ],
+            "infos": {
+                "compressedRAM": "1036800",
+                "compressedSize": "45318",
+                "extension": "png",
+                "originalRAM": "8294400",
+                "originalSize": "73297",
+                "settings": {
+                    "isCompressed": "true",
+                    "level": "2",
+                    "subtype": "9",
+                    "type": "1"
+                }
+            },
+            "uncompressed_file": "1708245192950205:9093"
+        }
+    },
+    "1708245192791573:9068": {
+        "IFileManager": {
+            "path": "Files/File_1708245192791573_9068.png"
+        }
+    },
+    "1708245192950205:9093": {
+        "IFileManager": {
+            "path": "Files/File_1708245192950205_9093.png"
+        }
+    },
+    "1708245193467165:9198": {
+        "IResourceController": {
+            "public": {
+                "path": "Orange Sun Sky Clouds Morning Snapchat Geofilter.png",
+                "hash": "f35874735c48aa478512cf6b576aa1b9"
+            }
+        }
+    },
+    "1708245241640278:20037": {
+        "IFileManager": {
+            "path": "Files/File_1708245241640278_20037.pvr"
+        }
+    }
+}

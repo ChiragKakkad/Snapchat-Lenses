@@ -1,0 +1,39 @@
+{
+    "1708245258134783:24575": {
+        "IFileManager": {
+            "path": "Files/File_1708245258134783_24575"
+        }
+    },
+    "1708245258139701:24576": {
+        "IResourceController": {
+            "name": "Smoothing",
+            "type": 2,
+            "subtype": 1,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1708245258139809:24577",
+            "fileId": "1708245258134783:24575",
+            "originalId": "1708245258294146:24605",
+            "publicId": "1708245259675946:24900",
+            "expected_hash": "63b01ba97765448dcb16125b9ba360e9"
+        },
+        "IResourceManager": {
+            "uid": "1708245258139809:24577",
+            "name": "Files/File_1708245258134783_24575",
+            "flags": 1
+        }
+    },
+    "1708245258294146:24605": {
+        "IFileManager": {
+            "path": "Files/File_1708245258294146_24605.lsmat"
+        }
+    },
+    "1708245259675946:24900": {
+        "IResourceController": {
+            "public": {
+                "path": "Smoothing.lsmat",
+                "hash": "9bb6bd75b15de456932356d86dd5830e"
+            }
+        }
+    }
+}

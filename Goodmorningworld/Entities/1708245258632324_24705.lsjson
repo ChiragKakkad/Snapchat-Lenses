@@ -1,0 +1,22 @@
+{
+    "1708245258632324:24705": {
+        "IResourceController": {
+            "name": "Textures",
+            "type": 0,
+            "subtype": -1,
+            "dependency": 0,
+            "hidden": false,
+            "publicId": "1708245258634655:24706",
+            "resources": [
+                "1708245258631551:24697"
+            ]
+        }
+    },
+    "1708245258634655:24706": {
+        "IResourceController": {
+            "public": {
+                "path": "Textures"
+            }
+        }
+    }
+}

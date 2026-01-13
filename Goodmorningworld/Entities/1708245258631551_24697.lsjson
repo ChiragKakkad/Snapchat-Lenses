@@ -1,0 +1,17 @@
+{
+    "1708245258631551:24697": {
+        "IResourceController": {
+            "name": "Screen Texture",
+            "type": 1,
+            "subtype": 16,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1708245258631539:24696"
+        },
+        "IResourceManager": {
+            "uid": "1708245258631539:24696",
+            "name": "Screen Texture",
+            "flags": 0
+        }
+    }
+}
