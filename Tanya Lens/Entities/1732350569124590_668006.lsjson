@@ -1,0 +1,80 @@
+{
+    "1732350569116299:668005": {
+        "IFileManager": {
+            "path": "Files/File_1732350569116299_668005.png"
+        }
+    },
+    "1732350569124590:668006": {
+        "IResourceController": {
+            "name": "Particles Texture",
+            "type": 1,
+            "subtype": 9,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1732350569127249:668007",
+            "fileId": "1732350569116299:668005",
+            "originalId": "1732350569128325:668012",
+            "publicId": "1732350569204161:668021",
+            "expected_hash": "dc68284cb7adf80339de9f3281a84262",
+            "additional": {
+                "originHash": "b4bcc9a3107b386b1f0b32d6c40455ef",
+                "subtype": "9"
+            }
+        },
+        "IResourceManager": {
+            "uid": "1732350569127249:668007",
+            "name": "Files/File_1732350569116299_668005.jpg",
+            "flags": 1
+        }
+    },
+    "1732350569127249:668007": {
+        "Compression::IController": {
+            "compressed_files": [
+                {
+                    "k": {
+                        "settings_hash": "1024",
+                        "uncompressed_hash": "b4bcc9a3107b386b1f0b32d6c40455ef"
+                    },
+                    "v": "1732350571183841:668381"
+                }
+            ],
+            "infos": {
+                "compressedRAM": "65536",
+                "compressedSize": "2042",
+                "extension": "png",
+                "originalRAM": "65536",
+                "originalSize": "6343",
+                "settings": {
+                    "isCompressed": "true",
+                    "level": "1",
+                    "subtype": "9",
+                    "type": "0"
+                }
+            },
+            "uncompressed_file": "1732350569170966:668020"
+        }
+    },
+    "1732350569128325:668012": {
+        "IFileManager": {
+            "path": "Files/File_1732350569128325_668012.png"
+        }
+    },
+    "1732350569170966:668020": {
+        "IFileManager": {
+            "path": "Files/File_1732350569170966_668020.png"
+        }
+    },
+    "1732350569204161:668021": {
+        "IResourceController": {
+            "public": {
+                "path": "Particles/Particles Texture.png",
+                "hash": "b4bcc9a3107b386b1f0b32d6c40455ef"
+            }
+        }
+    },
+    "1732350571183841:668381": {
+        "IFileManager": {
+            "path": "Files/File_1732350571183841_668381.png"
+        }
+    }
+}

@@ -1,0 +1,79 @@
+{
+    "1732346417154171:70556": {
+        "IFileManager": {
+            "path": "Files/File_1732346417154171_70556.pvr"
+        }
+    },
+    "1732346417177554:70557": {
+        "IResourceController": {
+            "name": "3",
+            "type": 1,
+            "subtype": 9,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1732346417224030:70568",
+            "fileId": "1732346417154171:70556",
+            "originalId": "1732346417226483:70573",
+            "publicId": "1732346417730203:70640",
+            "expected_hash": "cffe6a484d077166127b29de10050b70",
+            "additional": {
+                "originHash": "1d71ad1c21cc0a4e2290fed62b30d044"
+            }
+        },
+        "IResourceManager": {
+            "uid": "1732346417224030:70568",
+            "name": "Files/File_1732346417154171_70556.png",
+            "flags": 1
+        }
+    },
+    "1732346417224030:70568": {
+        "Compression::IController": {
+            "compressed_files": [
+                {
+                    "k": {
+                        "settings_hash": "2049",
+                        "uncompressed_hash": "1d71ad1c21cc0a4e2290fed62b30d044"
+                    },
+                    "v": "1732346763352633:114419"
+                }
+            ],
+            "infos": {
+                "compressedRAM": "1036800",
+                "compressedSize": "349859",
+                "extension": "png",
+                "originalRAM": "8294400",
+                "originalSize": "939522",
+                "settings": {
+                    "isCompressed": "true",
+                    "level": "2",
+                    "subtype": "9",
+                    "type": "1"
+                }
+            },
+            "uncompressed_file": "1732346417340733:70584"
+        }
+    },
+    "1732346417226483:70573": {
+        "IFileManager": {
+            "path": "Files/File_1732346417226483_70573.png"
+        }
+    },
+    "1732346417340733:70584": {
+        "IFileManager": {
+            "path": "Files/File_1732346417340733_70584.png"
+        }
+    },
+    "1732346417730203:70640": {
+        "IResourceController": {
+            "public": {
+                "path": "3.png",
+                "hash": "1d71ad1c21cc0a4e2290fed62b30d044"
+            }
+        }
+    },
+    "1732346763352633:114419": {
+        "IFileManager": {
+            "path": "Files/File_1732346763352633_114419.pvr"
+        }
+    }
+}

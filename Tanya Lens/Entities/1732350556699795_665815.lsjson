@@ -1,0 +1,42 @@
+{
+    "1732350556683230:665812": {
+        "IFileManager": {
+            "path": "Files/File_1732350556683230_665812.png"
+        }
+    },
+    "1732350556699795:665815": {
+        "IResourceController": {
+            "name": "Clean",
+            "type": 1,
+            "subtype": 9,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1732350556707028:665816",
+            "fileId": "1732350556683230:665812",
+            "originalId": "1732350556708113:665821",
+            "publicId": "1732350556718058:665822",
+            "expected_hash": "888d72629c8423d2383828c8597076ba",
+            "additional": {
+                "originHash": "888d72629c8423d2383828c8597076ba"
+            }
+        },
+        "IResourceManager": {
+            "uid": "1732350556707028:665816",
+            "name": "Files/File_1732350556683230_665812.png",
+            "flags": 1
+        }
+    },
+    "1732350556708113:665821": {
+        "IFileManager": {
+            "path": "Files/File_1732350556708113_665821.png"
+        }
+    },
+    "1732350556718058:665822": {
+        "IResourceController": {
+            "public": {
+                "path": "Clean.png",
+                "hash": "888d72629c8423d2383828c8597076ba"
+            }
+        }
+    }
+}

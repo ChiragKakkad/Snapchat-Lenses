@@ -1,0 +1,39 @@
+{
+    "1732350569256102:668029": {
+        "IFileManager": {
+            "path": "Files/File_1732350569256102_668029"
+        }
+    },
+    "1732350569264267:668031": {
+        "IResourceController": {
+            "name": "Particles Emitter Material",
+            "type": 2,
+            "subtype": 1,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1732350569264275:668032",
+            "fileId": "1732350569256102:668029",
+            "originalId": "1732350569397912:668036",
+            "publicId": "1732350570222722:668043",
+            "expected_hash": "e56c824f9cdd5f1821d501eb0b083de9"
+        },
+        "IResourceManager": {
+            "uid": "1732350569264275:668032",
+            "name": "Files/File_1732350569256102_668029",
+            "flags": 1
+        }
+    },
+    "1732350569397912:668036": {
+        "IFileManager": {
+            "path": "Files/File_1732350569397912_668036.lsmat"
+        }
+    },
+    "1732350570222722:668043": {
+        "IResourceController": {
+            "public": {
+                "path": "Particles/Particles Emitter Material.lsmat",
+                "hash": "c6520b9753729de2e64ea7763e63345e"
+            }
+        }
+    }
+}

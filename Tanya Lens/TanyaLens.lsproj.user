@@ -1,0 +1,98 @@
+{
+    "InspectorUiComponent": {
+        "collapsedList": [
+            [
+                "1732350387592489:640420",
+                "1732350448679310:649077"
+            ]
+        ]
+    },
+    "MapUiComponent": {},
+    "Material::UiComponent": {
+        "active_graph_asset": "1732350569264275:668032"
+    },
+    "MetaInfoUIComponent": {},
+    "ObjectTracking3DUIComponent": {
+        "foldedOwnerSceneObjects": []
+    },
+    "PreviewUiComponent": {},
+    "ResourceUiComponent": {
+        "collapsedList": [
+            [
+                [
+                    "1"
+                ],
+                [
+                    "2"
+                ],
+                [
+                    "3"
+                ],
+                [
+                    "Cinematic"
+                ],
+                [
+                    "Clean"
+                ],
+                [
+                    "Particles"
+                ],
+                [
+                    "Particles",
+                    "Particles Emitter Material"
+                ],
+                [
+                    "Particles",
+                    "Particles Mesh"
+                ],
+                [
+                    "Particles",
+                    "Particles Texture"
+                ],
+                [
+                    "TapToChange (2)"
+                ]
+            ]
+        ]
+    },
+    "SceneTreeUiComponent": {
+        "collapsedList": [
+            []
+        ],
+        "selectionSetList": {}
+    },
+    "Script::UiComponent": {
+        "active_graph_asset": "1732345920009192:4770"
+    },
+    "VFX::UiComponent": {
+        "active_graph_asset": "-1:-1"
+    },
+    "IFileManager": {},
+    "IResourceManager": {},
+    "InspectorComponent": {},
+    "LayerComponent": {},
+    "RemoteApi::ModelManager": {},
+    "RenderOrderComponent": {},
+    "WorldComponent": {},
+    "AssetImportController": {},
+    "Compression::IController": {},
+    "DigitalGoodsController": {},
+    "IResourceController": {
+        "sourcePaths": {
+            "1732345920007550:4769": "C:/Users/Chiku/AppData/Local/Snap/Lens Studio/cache/temp/StudioJNpBsdEEXeNc//system//emergencyFiles/emergencyGraph.lsscript",
+            "1732346159904054:39563": "C:/Users/Chiku/Desktop/1.png",
+            "1732346416065681:70400": "C:/Users/Chiku/Desktop/2.png",
+            "1732346417177554:70557": "C:/Users/Chiku/Desktop/3.png",
+            "1732350496380601:656977": "C:/Program Files/Snap Inc/Lens Studio//Studio3DResources.bundle/post_effects/Cinematic.png",
+            "1732350556699795:665815": "C:/Program Files/Snap Inc/Lens Studio//Studio3DResources.bundle/post_effects/Clean.png",
+            "1732350568941662:667982": "C:/Users/Chiku/AppData/Local/Snap/Lens Studio/cache/temp/StudioJNpBsdEEXeNc//system//emergencyFiles/emergencyMesh.mesh",
+            "1732350569124590:668006": "C:/Users/Chiku/AppData/Local/Snap/Lens Studio/cache/temp/StudioJNpBsdEEXeNc//system//emergencyFiles/emergencyJpg.jpg"
+        }
+    },
+    "InspectorController": {
+        "selection": null
+    },
+    "ObjectPrefabController": {},
+    "ObjectTracking3DController": {},
+    "ScriptModulesController": {}
+}

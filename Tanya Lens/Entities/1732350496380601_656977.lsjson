@@ -1,0 +1,42 @@
+{
+    "1732350496365319:656976": {
+        "IFileManager": {
+            "path": "Files/File_1732350496365319_656976.png"
+        }
+    },
+    "1732350496380601:656977": {
+        "IResourceController": {
+            "name": "Cinematic",
+            "type": 1,
+            "subtype": 9,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1732350496383240:656978",
+            "fileId": "1732350496365319:656976",
+            "originalId": "1732350496386039:656983",
+            "publicId": "1732350496420925:656986",
+            "expected_hash": "16d9fbfab32f3264f36b189ba989b44e",
+            "additional": {
+                "originHash": "16d9fbfab32f3264f36b189ba989b44e"
+            }
+        },
+        "IResourceManager": {
+            "uid": "1732350496383240:656978",
+            "name": "Files/File_1732350496365319_656976.png",
+            "flags": 1
+        }
+    },
+    "1732350496386039:656983": {
+        "IFileManager": {
+            "path": "Files/File_1732350496386039_656983.png"
+        }
+    },
+    "1732350496420925:656986": {
+        "IResourceController": {
+            "public": {
+                "path": "Cinematic.png",
+                "hash": "16d9fbfab32f3264f36b189ba989b44e"
+            }
+        }
+    }
+}

@@ -1,0 +1,95 @@
+{
+    "1732350568924071:667979": {
+        "IFileManager": {
+            "path": "Files/File_1732350568924071_667979.mesh"
+        }
+    },
+    "1732350568941662:667982": {
+        "IResourceController": {
+            "name": "Particles Mesh",
+            "type": 3,
+            "subtype": 0,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1732350568987536:667984",
+            "fileId": "1732350568924071:667979",
+            "publicId": "1732350569059043:667998",
+            "expected_hash": "5e074a91da144c79366fdd3f0a87066a",
+            "additional": {
+                "info": {
+                    "hasBlendShapes": "false",
+                    "vertexAttribs": [
+                        {
+                            "canBeDisabled": "false",
+                            "format": "9",
+                            "semantic": "position"
+                        },
+                        {
+                            "canBeDisabled": "true",
+                            "format": "9",
+                            "semantic": "texture0"
+                        }
+                    ]
+                }
+            }
+        },
+        "IResourceManager": {
+            "uid": "1732350568987536:667984",
+            "name": "Files/File_1732350568924071_667979.mesh",
+            "flags": 1
+        }
+    },
+    "1732350568987536:667984": {
+        "Compression::IController": {
+            "compressed_files": "",
+            "infos": {
+                "compressedRAM": "92",
+                "compressedSize": "542",
+                "extension": "mesh",
+                "originalRAM": "92",
+                "originalSize": "542",
+                "settings": {
+                    "attributeFormat": "",
+                    "draco": {
+                        "colorBits": "8",
+                        "compressLvl": "7",
+                        "normalBits": "8",
+                        "posBits": "11",
+                        "texBits": "10"
+                    },
+                    "info": {
+                        "hasBlendShapes": "false",
+                        "vertexAttribs": [
+                            {
+                                "canBeDisabled": "false",
+                                "format": "9",
+                                "semantic": "position"
+                            },
+                            {
+                                "canBeDisabled": "true",
+                                "format": "9",
+                                "semantic": "texture0"
+                            }
+                        ]
+                    },
+                    "isCompressed": "false",
+                    "type": "0"
+                }
+            },
+            "uncompressed_file": "1732350569023694:667997"
+        }
+    },
+    "1732350569023694:667997": {
+        "IFileManager": {
+            "path": "Files/File_1732350569023694_667997.mesh"
+        }
+    },
+    "1732350569059043:667998": {
+        "IResourceController": {
+            "public": {
+                "path": "Particles/Particles Mesh.mesh",
+                "hash": "5e074a91da144c79366fdd3f0a87066a"
+            }
+        }
+    }
+}

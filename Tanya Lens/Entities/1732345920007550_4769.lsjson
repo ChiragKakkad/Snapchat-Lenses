@@ -1,0 +1,44 @@
+{
+    "1732345919979986:4763": {
+        "IFileManager": {
+            "path": "Files/File_1732345919979986_4763"
+        }
+    },
+    "1732345920007550:4769": {
+        "IResourceController": {
+            "name": "TapToChange (2)",
+            "type": 4,
+            "subtype": 1,
+            "dependency": 0,
+            "hidden": false,
+            "uid": "1732345920009192:4770",
+            "fileId": "1732345919979986:4763",
+            "originalId": "1732345920037213:4774",
+            "publicId": "1732345920596847:4864",
+            "expected_hash": "04aeaf1ca4cc99f6869c705dacfc76a2"
+        },
+        "IResourceManager": {
+            "uid": "1732345920009192:4770",
+            "name": "Files/File_1732345919979986_4763",
+            "flags": 1
+        }
+    },
+    "1732345920009192:4770": {
+        "ScriptModulesController": {
+            "dependent_module_names": []
+        }
+    },
+    "1732345920037213:4774": {
+        "IFileManager": {
+            "path": "Files/File_1732345920037213_4774.lsscript"
+        }
+    },
+    "1732345920596847:4864": {
+        "IResourceController": {
+            "public": {
+                "path": "TapToChange (2).lsscript",
+                "hash": "d3110544124b54d1541a7d0dc3ae261f"
+            }
+        }
+    }
+}

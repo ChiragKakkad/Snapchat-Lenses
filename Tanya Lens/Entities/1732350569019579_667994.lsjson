@@ -1,0 +1,24 @@
+{
+    "1732350569019579:667994": {
+        "IResourceController": {
+            "name": "Particles",
+            "type": 0,
+            "subtype": -1,
+            "dependency": 0,
+            "hidden": false,
+            "publicId": "1732350569020552:667995",
+            "resources": [
+                "1732350568941662:667982",
+                "1732350569124590:668006",
+                "1732350569264267:668031"
+            ]
+        }
+    },
+    "1732350569020552:667995": {
+        "IResourceController": {
+            "public": {
+                "path": "Particles"
+            }
+        }
+    }
+}
